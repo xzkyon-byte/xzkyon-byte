@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img">
+  <title>LIN.CRAZY DORAMA</title>
+  <rect width="96" height="96" rx="22" fill="#e1dffc"/>
+  <g stroke="#16273f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 13l14 14 12-14" fill="none"/>
+    <path d="M28 71v7m40-7v7" stroke-width="7"/>
+    <rect x="16" y="29" width="66" height="45" rx="9" fill="#16273f"/>
+    <rect x="14" y="26" width="66" height="45" rx="8" fill="#ffbd63"/>
+    <rect x="21" y="33" width="40" height="31" rx="8" fill="#26415a"/>
+    <path d="M28 51v-9q0-3 3-3h6" fill="none" stroke="#89c2be" stroke-width="2.5"/>
+    <path fill="#ffefce" d="M37 40l13 9-13 8Z" stroke="none"/>
+    <circle cx="70" cy="39" r="4" fill="#fff2ce" stroke-width="2.7"/>
+    <path d="M68 50h4m-4 5h4m-4 5h4" stroke-width="2.7"/>
+  </g>
+</svg>

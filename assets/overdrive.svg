@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img">
+  <title>OVERDRIVE</title>
+  <rect width="96" height="96" rx="22" fill="#ffe2bf"/>
+  <g stroke="#16273f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 40h11m-6-7h12M6 48h7" fill="none" stroke-width="2.5"/>
+    <path d="M12 60h76" fill="none" stroke="#bd855d" stroke-width="3.7"/>
+    <path fill="#f76540" d="M15 56l5-13 13-13q3-3 8-3h16q4 0 8 5l8 11 10 3q3 1 3 6v6H15Z"/>
+    <path fill="#1b354d" d="M25 43l11-11h20q4 0 7 4l5 7Z" stroke-width="2"/>
+    <path d="M43 33h-6l-8 8h7zm12 0h-4l-1 8h13z" fill="#83bebf" stroke="none"/>
+    <path d="M27 49h9m45-1 3 3" stroke="#fff2cb"/>
+    <path d="M49 48h5M19 55h64" stroke-width="2"/>
+    <path fill="#fff1cf" d="M9 51h9v6H9zM81 53h8v5h-8z"/>
+    <g fill="#16273f">
+      <circle cx="30" cy="58" r="9"/><circle cx="70" cy="58" r="9"/>
+    </g>
+    <g fill="#ffefc8" stroke="none">
+      <circle cx="30" cy="58" r="4"/><circle cx="70" cy="58" r="4"/>
+    </g>
+    <path d="M12 70h48m-17 6h25" fill="none" stroke-width="2.2"/>
+  </g>
+</svg>
