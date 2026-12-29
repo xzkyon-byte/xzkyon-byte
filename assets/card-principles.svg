@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" role="img" aria-labelledby="t d">
+  <title id="t">Engineering Principles</title>
+  <desc id="d">工程取向：自托管优先、默认安全、可复现交付。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0c1620"/><stop offset="100%" stop-color="#081018"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f5b963"/><stop offset="100%" stop-color="#f5b963" stop-opacity="0.15"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="518" height="268" rx="16" fill="url(#bg)" stroke="#1e3342" stroke-width="1.5"/>
+  <path d="M20 20 H92" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="36" y="58" font-size="12" font-weight="600" letter-spacing="2.4" fill="#f5b963" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">04 · PRINCIPLES</text>
+    <text x="36" y="102" font-size="19" font-weight="650" fill="#f1f5f9">自托管优先</text>
+    <text x="36" y="128" font-size="14" fill="#8ca0b2">数据留在自己手里，少依赖外部服务</text>
+    <text x="36" y="166" font-size="19" font-weight="650" fill="#f1f5f9">默认安全</text>
+    <text x="36" y="192" font-size="14" fill="#8ca0b2">dry-run 兜底，凭据与运行数据不入库</text>
+    <path d="M36 218 H484" stroke="#1e3342" stroke-width="1"/>
+    <text x="36" y="244" font-size="14" letter-spacing="0.6" fill="#f5b963">可复现交付 · 干净历史 · MIT</text>
+  </g>
+</svg>
